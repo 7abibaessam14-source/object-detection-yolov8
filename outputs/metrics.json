@@ -1,0 +1,16 @@
+{
+  "dataset": "COCO128 (128 images, subset of COCO train2017)",
+  "model": "YOLOv8n pretrained",
+  "images": 128,
+  "precision": 0.6386,
+  "recall": 0.5361,
+  "mAP50": 0.6098,
+  "mAP50_95": 0.4488,
+  "speed_ms_per_image_cpu": {
+    "preprocess": 0.9,
+    "inference": 33.3,
+    "loss": 0.0,
+    "postprocess": 1.5
+  },
+  "caveat": "model was trained on COCO train2017, so this is optimistic and not a test on unseen data"
+}

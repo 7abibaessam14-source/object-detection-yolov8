@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+secrets.toml
+secrets.h
+*.key
+yolov8n.pt
+datasets/
+runs/
+
